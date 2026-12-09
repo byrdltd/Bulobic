@@ -88,6 +88,8 @@ More games are on the way. Each one arrives through an automatic update with the
 
 ## Legal
 
+Use of Bulobic is subject to the [Terms of Use](TERMS.md).
+
 Bulobic isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
 
 © byrdltd. All rights reserved.
