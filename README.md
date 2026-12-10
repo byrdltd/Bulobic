@@ -51,7 +51,7 @@
 ## Library
 
 - Matches, screen recordings, clips, reels, drafts and replays in their own tabs; filter by game, mode, map, character or result, search, keep favourites and sort recordings into folders.
-- Videos are kept in Videos\Bulobic, or a folder you choose. Set a storage limit: the oldest recordings make room, favourites and clips stay. Deleted recordings wait in Deleted for a week (or as long as you choose) and can be restored until then.
+- Videos are kept in Videos\Bulobic, or a folder you choose. Set a storage limit: the oldest recordings make room, favourites and clips stay. Deleted recordings wait in Deleted for a week (or as long as you choose) and can be restored until then; if the disk fills up while recording, the oldest deleted ones go first.
 - Starts quietly with Windows and waits in the tray.
 - In English and Turkish. Signed updates arrive on their own, with their notes under What's new.
 
