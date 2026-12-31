@@ -25,18 +25,17 @@
 
 ## Recording
 
-- **Automatic or manual.** Turn on automatic recording for supported games to save each match separately. You can also record your screen with one click, whatever you play.
-- **Instant clips.** Press F9 while recording and the last moments are saved as their own clip.
-- **Notes.** Press F10 to mark a moment; it waits for you on the timeline.
-- **Separate audio.** Game audio, voice chat and your microphone are recorded on their own tracks, so each can be turned up, down or off later. Voice chat is picked up from Discord or another app on its own; in Settings you choose what each track records and see its level live.
-- **Quality that fits your PC.** AV1 hardware encoding where your graphics card has it, H.264 elsewhere, with resolution and frame rate to choose.
+- **Automatic or manual.** Save each supported match separately or record any game or your desktop with one click. Choose which screen to record, whether to include the cursor and whether to show the yellow recording border.
+- **Save the last few moments.** Press **F9** for an instant clip or **F10** to mark a moment for later. You can change both keys and the clip length.
+- **Separate audio.** Record game sound, voice chat and your microphone separately. Check the levels before you play and adjust each track during playback. You can also capture all PC audio instead of just the game.
+- **Recording quality.** See how much space an hour of video will take as you choose your settings. Check your remaining recording time before starting a match.
 
 ## Studio
 
-- **The whole match on one timeline.** Every kill, death and round the game reports is marked from its own match data, one click away.
-- **Timeline zoom.** Scroll the mouse wheel over a moment to zoom in up to 4×. Scroll back to see the whole match.
-- **Skip the downtime.** Enable automatic trimming to remove the lobby, agent selection and loading screen. During playback you can skip the gaps between rounds.
-- **Lossless clips.** Cut any part of a recording without re-encoding, keeping only the audio tracks you want.
+- **Find a moment.** Pick a round or filter the timeline by kills, deaths or notes. Scroll the mouse wheel over a moment to zoom in up to 4×.
+- **Review a play.** Step through the video frame by frame, draw arrows or circles over the action and press **B** to mark a moment as you watch.
+- **Skip the wait.** Automatically trim the lobby, agent selection and loading screen. Skip breaks and buy phases during playback. If a recording contains several matches, split them into separate videos and keep the original.
+- **Cut a clip.** Set the start with **I** and the end with **O**, choose which audio tracks to keep and save the clip without losing quality. Copy the file to paste it into a chat.
 
 ## Reels
 
@@ -44,10 +43,10 @@
   <a href="https://bulobi.com/bulobic/screens/reel-en-fadd55ad872f-2160w.webp"><img src="https://bulobi.com/bulobic/screens/reel-en-fadd55ad872f-2160w.webp" width="900" alt="Bulobic montage editor with a scene list, timeline and export options"></a>
 </p>
 
-- **Automatic drafts.** Turn on draft creation to have a reel ready to edit after the match.
-- **Your focus.** All kills, single kills, multikills, clutches, your deaths for review, your notes or the best moments of the match; narrowed to one weapon or one opponent if you like.
-- **Your cut.** Reorder, trim or hide scenes, turn audio tracks on or off scene by scene, add transitions, then make the video. Without transitions it is ready at once, with no quality lost.
-- **Ready to share.** Keep the original quality or choose a 20 MB or 50 MB target for sharing. Export in 16:9 or 9:16.
+- **Automatic drafts.** Turn on automatic drafts to get a reel after each match. Preview it directly from your recording. A separate video is created only when you export.
+- **Pick your highlights.** Pick all kills, single kills, multikills, clutches, deaths, notes or the best moments of a match. Narrow the selection to a weapon or opponent, or set a time limit to keep the strongest moments.
+- **Edit each scene.** Reorder, trim or hide scenes. Choose which tracks to hear in each scene or apply one mix to all of them. Cut directly between scenes or add a dissolve, fade, flash or wipe.
+- **Share your reel.** Export in 16:9 or use a centred 9:16 crop for phones. Choose a 20 MB or 50 MB target if needed. Bulobic checks free space first and marks the previous export when you edit the draft.
 
 ## Library
 
@@ -55,14 +54,17 @@
   <a href="https://bulobi.com/bulobic/screens/matches-en-fadd55ad872f-2160w.webp"><img src="https://bulobi.com/bulobic/screens/matches-en-fadd55ad872f-2160w.webp" width="900" alt="Bulobic Library showing three matches with agent portraits, scores and kill counts"></a>
 </p>
 
-- **Browse by type.** Switch between matches, screen recordings, clips, reels, drafts and replays.
-- **Find a match.** Look for the agent portrait, score and kill count on VALORANT match cards. Search or filter by game, mode, map, character or result.
+- **Browse by type.** Switch between matches, screen recordings, clips, reels, drafts and replays. Match cards show the map, agent, score and kill count.
+- **Find a recording.** Search by name, game, mode, map or agent. Filter by result and sort by date, length or size.
 - **Pick up your search.** Use the side buttons on your mouse or press **Alt + ←** and **Alt + →** to move between recordings and your filtered library.
-- **Organise in batches.** Select several recordings to add them to Favourites, move them to a folder or send them to Deleted.
-- **Manage storage.** Videos go to `Videos\Bulobic` or a folder you choose. At your storage limit, the oldest recordings make room first. Favourites and clips stay.
-- **Restore a recording.** Open Deleted to recover a video within the retention period you set in Settings. The default is one week. If the disk fills up during recording, Bulobic permanently removes the oldest items in Deleted first.
-- Enable **Start with Windows** to launch quietly in the tray.
-- In English and Turkish. Signed updates arrive on their own, with their notes under What's new.
+- **Organise in batches.** Select several recordings to add them to Favourites, move them into folders or send them to Deleted.
+- **Manage storage.** Keep recordings in `Videos\Bulobic` or move them to another folder or drive from Settings. When you reach your storage limit, the oldest recordings move to Deleted. Favourites and clips are protected.
+- **Restore a recording.** Recover videos from Deleted for up to a week by default. You can change this period in Settings. If space runs low, Bulobic can permanently remove the oldest items in Deleted sooner.
+
+## Preferences
+
+- Enable **Start with Windows** to launch quietly in the tray. Adjust the interface size and choose English, Turkish or the Windows language.
+- Signed updates download automatically. Read the changes in **What's new**.
 
 ## Supported games
 
@@ -70,9 +72,10 @@ You can record any game manually. For supported games, Bulobic also uses match d
 
 ### VALORANT
 
-- Kills, deaths, assists, plants, defuses, ACEs, clutches and round results on the timeline.
-- Deathmatch placed on the recording too, with your final place instead of a score.
-- Reels by agent and weapon, and replays you watch in the game recorded as well.
+- Jump to kills, deaths, assists, Spike plants and defuses, aces, clutches and round results. If events are missing, try rebuilding the timeline from the game’s records.
+- See your final placement in Deathmatch instead of a score.
+- Choose which modes to record. The practice range is skipped when detected. If Bulobic can’t tell when a match starts or ends, it may record while the game is open.
+- Save replays you watch in the game as videos. You can also have Bulobic delete the downloaded replay file after recording. Your video stays, but you’ll need to download the replay again to watch it in the game.
 
 <details>
 <summary>View game recording settings</summary>
