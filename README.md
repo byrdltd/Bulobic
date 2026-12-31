@@ -25,7 +25,8 @@
 
 ## Recording
 
-- **Automatic or manual.** Save each supported match separately or record any game or your desktop with one click. Choose which screen to record, whether to include the cursor and whether to show the yellow recording border.
+- **Automatic or manual.** Bulobic records supported matches automatically by default. You can turn this off in Settings or start a recording of any game or your desktop with one click.
+- **Screen and cursor.** Choose a screen to record. The cursor and the yellow recording border are hidden by default. You can show either one separately.
 - **Save the last few moments.** Press **F9** for an instant clip or **F10** to mark a moment for later. You can change both keys and the clip length.
 - **Separate audio.** Record game sound, voice chat and your microphone separately. Check the levels before you play and adjust each track during playback. You can also capture all PC audio instead of just the game.
 - **Recording quality.** See how much space an hour of video will take as you choose your settings. Check your remaining recording time before starting a match.
@@ -34,7 +35,7 @@
 
 - **Find a moment.** Pick a round or filter the timeline by kills, deaths or notes. Scroll the mouse wheel over a moment to zoom in up to 4×.
 - **Review a play.** Step through the video frame by frame, draw arrows or circles over the action and press **B** to mark a moment as you watch.
-- **Skip the wait.** Automatically trim the lobby, agent selection and loading screen. Skip breaks and buy phases during playback. If a recording contains several matches, split them into separate videos and keep the original.
+- **Skip the wait.** By default, Bulobic trims the lobby, agent selection and loading screen. Skip breaks and buy phases during playback. If a recording contains several matches, split them into separate videos and keep the original.
 - **Cut a clip.** Set the start with **I** and the end with **O**, choose which audio tracks to keep and save the clip without losing quality. Copy the file to paste it into a chat.
 
 ## Reels
@@ -43,10 +44,10 @@
   <a href="https://bulobi.com/bulobic/screens/reel-en-fadd55ad872f-2160w.webp"><img src="https://bulobi.com/bulobic/screens/reel-en-fadd55ad872f-2160w.webp" width="900" alt="Bulobic montage editor with a scene list, timeline and export options"></a>
 </p>
 
-- **Automatic drafts.** Turn on automatic drafts to get a reel after each match. Preview it directly from your recording. A separate video is created only when you export.
+- **Automatic drafts.** Bulobic prepares a draft after each supported match by default. You can turn this off in Settings. Preview it directly from your recording. A separate video is created only when you export.
 - **Pick your highlights.** Pick all kills, single kills, multikills, clutches, deaths, notes or the best moments of a match. Narrow the selection to a weapon or opponent, or set a time limit to keep the strongest moments.
 - **Edit each scene.** Reorder, trim or hide scenes. Choose which tracks to hear in each scene or apply one mix to all of them. Cut directly between scenes or add a dissolve, fade, flash or wipe.
-- **Share your reel.** Export in 16:9 or use a centred 9:16 crop for phones. Choose a 20 MB or 50 MB target if needed. Bulobic checks free space first and marks the previous export when you edit the draft.
+- **Share your reel.** Keep the original size or choose a 20 MB or 50 MB target. Export in 16:9 or use a centred 9:16 crop for phones. Bulobic checks free space first and marks the previous export when you edit the draft.
 
 ## Library
 
@@ -56,7 +57,7 @@
 
 - **Browse by type.** Switch between matches, screen recordings, clips, reels, drafts and replays. Match cards show the map, agent, score and kill count.
 - **Find a recording.** Search by name, game, mode, map or agent. Filter by result and sort by date, length or size.
-- **Pick up your search.** Use the side buttons on your mouse or press **Alt + ←** and **Alt + →** to move between recordings and your filtered library.
+- **Back and forward.** Use the mouse side buttons or **Alt + ←** and **Alt + →** to revisit pages in Library, Studio and Settings. Your search and filters stay in place.
 - **Organise in batches.** Select several recordings to add them to Favourites, move them into folders or send them to Deleted.
 - **Manage storage.** Keep recordings in `Videos\Bulobic` or move them to another folder or drive from Settings. When you reach your storage limit, the oldest recordings move to Deleted. Favourites and clips are protected.
 - **Restore a recording.** Recover videos from Deleted for up to a week by default. You can change this period in Settings. If space runs low, Bulobic can permanently remove the oldest items in Deleted sooner.
@@ -75,7 +76,8 @@ You can record any game manually. For supported games, Bulobic also uses match d
 - Jump to kills, deaths, assists, Spike plants and defuses, aces, clutches and round results. If events are missing, try rebuilding the timeline from the game’s records.
 - See your final placement in Deathmatch instead of a score.
 - Choose which modes to record. The practice range is skipped when detected. If Bulobic can’t tell when a match starts or ends, it may record while the game is open.
-- Save replays you watch in the game as videos. You can also have Bulobic delete the downloaded replay file after recording. Your video stays, but you’ll need to download the replay again to watch it in the game.
+- Bulobic records replays you watch in the game by default. You can disable replay recording separately.
+- Automatic deletion of downloaded replay files is off by default. If you enable it, Bulobic keeps the video but removes the game’s replay file after recording. To watch it in the game again, you’ll need to download it again.
 
 <details>
 <summary>View game recording settings</summary>
@@ -98,6 +100,7 @@ More games are on the way. Each one arrives through an automatic update with the
 
 ## Privacy
 
+- Closing the window leaves Bulobic running in the system tray. To stop recording and exit the app, choose **Quit** from the tray menu.
 - Your recordings stay on your own computer and are never uploaded. No usage data, no ads.
 - Sign-in happens in your browser, on bulobi.com: your password never reaches Bulobic. Bulobic only learns your account name.
 - You can disconnect Bulobic at any time from your bulobi.com profile.
