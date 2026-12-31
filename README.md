@@ -25,7 +25,7 @@
 
 ## Recording
 
-- **Automatic or manual.** In a supported game, recording starts with the match and stops when it ends. Any other time, one click records your screen, whatever you play.
+- **Automatic or manual.** Turn on automatic recording for supported games to save each match separately. You can also record your screen with one click, whatever you play.
 - **Instant clips.** Press F9 while recording and the last moments are saved as their own clip.
 - **Notes.** Press F10 to mark a moment; it waits for you on the timeline.
 - **Separate audio.** Game audio, voice chat and your microphone are recorded on their own tracks, so each can be turned up, down or off later. Voice chat is picked up from Discord or another app on its own; in Settings you choose what each track records and see its level live.
@@ -34,7 +34,8 @@
 ## Studio
 
 - **The whole match on one timeline.** Every kill, death and round the game reports is marked from its own match data, one click away.
-- **No waiting around.** The time outside the match is cut, and the gaps between rounds can be skipped.
+- **Timeline zoom.** Scroll the mouse wheel over a moment to zoom in up to 4×. Scroll back to see the whole match.
+- **Skip the downtime.** Enable automatic trimming to remove the lobby, agent selection and loading screen. During playback you can skip the gaps between rounds.
 - **Lossless clips.** Cut any part of a recording without re-encoding, keeping only the audio tracks you want.
 
 ## Reels
@@ -43,21 +44,25 @@
   <img src="https://bulobi.com/bulobic/screens/reel-en-2160w.webp" width="900" alt="A montage draft and its scenes in Bulobic">
 </p>
 
-- **Ready when the match ends.** A reel of your kills is drafted as soon as the match is over.
+- **Automatic drafts.** Turn on draft creation to have a reel ready to edit after the match.
 - **Your focus.** All kills, single kills, multikills, clutches, your deaths for review, your notes or the best moments of the match; narrowed to one weapon or one opponent if you like.
 - **Your cut.** Reorder, trim or hide scenes, turn audio tracks on or off scene by scene, add transitions, then make the video. Without transitions it is ready at once, with no quality lost.
-- **Ready to share.** At the source's quality, or small enough for Discord (20 or 50 MB), in 16:9 or 9:16.
+- **Ready to share.** Keep the original quality or choose a 20 MB or 50 MB target for sharing. Export in 16:9 or 9:16.
 
 ## Library
 
-- Matches, screen recordings, clips, reels, drafts and replays in their own tabs; filter by game, mode, map, character or result, search, keep favourites and sort recordings into folders.
-- Videos are kept in Videos\Bulobic, or a folder you choose. Set a storage limit: the oldest recordings make room, favourites and clips stay. Deleted recordings wait in Deleted for a week (or as long as you choose) and can be restored until then; if the disk fills up while recording, the oldest deleted ones go first.
-- Starts quietly with Windows and waits in the tray.
+- **Browse by type.** Switch between matches, screen recordings, clips, reels, drafts and replays.
+- **Find a match.** Look for the agent portrait, score and kill count on VALORANT match cards. Search or filter by game, mode, map, character or result.
+- **Pick up your search.** Use the side buttons on your mouse or press **Alt + ←** and **Alt + →** to move between recordings and your filtered library.
+- **Organise in batches.** Select several recordings to add them to Favourites, move them to a folder or send them to Deleted.
+- **Manage storage.** Videos go to `Videos\Bulobic` or a folder you choose. At your storage limit, the oldest recordings make room first. Favourites and clips stay.
+- **Restore a recording.** Open Deleted to recover a video within the retention period you set in Settings. The default is one week. If the disk fills up during recording, Bulobic permanently removes the oldest items in Deleted first.
+- Enable **Start with Windows** to launch quietly in the tray.
 - In English and Turkish. Signed updates arrive on their own, with their notes under What's new.
 
 ## Supported games
 
-Bulobic records any game with one click. A supported game goes further: recording starts and stops with the match, the game's own match data marks every moment, and a reel is drafted when the match ends.
+You can record any game manually. For supported games, Bulobic also uses match data to mark events on the timeline and prepare reel drafts.
 
 ### VALORANT
 
