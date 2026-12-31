@@ -26,7 +26,7 @@
 ## Recording
 
 - **Automatic or manual.** Bulobic records supported matches automatically by default. You can turn this off in Settings or start a recording of any game or your desktop with one click.
-- **Screen and cursor.** Choose a screen to record. The cursor and the yellow recording border are hidden by default. You can show either one separately.
+- **Screen and cursor.** Choose a screen to record. By default, Bulobic hides the cursor in the video and the yellow recording border on screen when Windows allows it. You can show either one separately.
 - **Save the last few moments.** Press **F9** for an instant clip or **F10** to mark a moment for later. You can change both keys and the clip length.
 - **Separate audio.** Record game sound, voice chat and your microphone separately. Check the levels before you play and adjust each track during playback. You can also capture all PC audio instead of just the game.
 - **Recording quality.** See how much space an hour of video will take as you choose your settings. Check your remaining recording time before starting a match.
