@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="https://bulobi.com/bulobic/screens/match-en-2160w.webp" width="900" alt="A match in Bulobic: its events on the timeline">
+  <a href="https://bulobi.com/bulobic/screens/match-en-fadd55ad872f-2160w.webp"><img src="https://bulobi.com/bulobic/screens/match-en-fadd55ad872f-2160w.webp" width="900" alt="A Lotus match in Bulobic Studio with round results and events on the timeline"></a>
 </p>
 
 ## Recording
@@ -41,7 +41,7 @@
 ## Reels
 
 <p align="center">
-  <img src="https://bulobi.com/bulobic/screens/reel-en-2160w.webp" width="900" alt="A montage draft and its scenes in Bulobic">
+  <a href="https://bulobi.com/bulobic/screens/reel-en-fadd55ad872f-2160w.webp"><img src="https://bulobi.com/bulobic/screens/reel-en-fadd55ad872f-2160w.webp" width="900" alt="Bulobic montage editor with a scene list, timeline and export options"></a>
 </p>
 
 - **Automatic drafts.** Turn on draft creation to have a reel ready to edit after the match.
@@ -50,6 +50,10 @@
 - **Ready to share.** Keep the original quality or choose a 20 MB or 50 MB target for sharing. Export in 16:9 or 9:16.
 
 ## Library
+
+<p align="center">
+  <a href="https://bulobi.com/bulobic/screens/matches-en-fadd55ad872f-2160w.webp"><img src="https://bulobi.com/bulobic/screens/matches-en-fadd55ad872f-2160w.webp" width="900" alt="Bulobic Library showing three matches with agent portraits, scores and kill counts"></a>
+</p>
 
 - **Browse by type.** Switch between matches, screen recordings, clips, reels, drafts and replays.
 - **Find a match.** Look for the agent portrait, score and kill count on VALORANT match cards. Search or filter by game, mode, map, character or result.
@@ -69,6 +73,15 @@ You can record any game manually. For supported games, Bulobic also uses match d
 - Kills, deaths, assists, plants, defuses, ACEs, clutches and round results on the timeline.
 - Deathmatch placed on the recording too, with your final place instead of a score.
 - Reels by agent and weapon, and replays you watch in the game recorded as well.
+
+<details>
+<summary>View game recording settings</summary>
+
+<p align="center">
+  <a href="https://bulobi.com/bulobic/screens/settings-game-en-fadd55ad872f-2160w.webp"><img src="https://bulobi.com/bulobic/screens/settings-game-en-fadd55ad872f-2160w.webp" width="900" alt="Bulobic game settings for automatic recording and montage drafts"></a>
+</p>
+
+</details>
 
 ### Next
 
